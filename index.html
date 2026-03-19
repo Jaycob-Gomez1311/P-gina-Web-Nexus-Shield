@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXUS SHIELD</title>
+
+<link rel="stylesheet" href="estilos.css">
+<script src="script.js"></script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ERROR -->
+<div id="pantalla-error">
+    <h1>ERROR 404</h1>
+    <p>Sistema comprometido...</p>
+    <button onclick="recuperar(); sonido()">Restaurar Nexus</button>
+</div>
+
+<div id="contenido" style="display:none">
+
+<header>
+
+<img src="img/logo.png" alt="Logo Nexus" class="logo">
+
+<h1 class="glitch-text" data-text="NEXUS SHIELD">NEXUS SHIELD</h1>
+
+<nav>
+<a href="historia.html" onclick="sonido()">Incidente</a>
+<a href="servicios.html" onclick="sonido()">Servicios</a>
+<a href="contacto.html" onclick="sonido()">Contacto</a>
+</nav>
+
+<button onclick="modoOscuro()">Modo</button>
+
+</header>
+
+<main>
+
+<section>
+<h2>Defendemos tu mundo digital</h2>
+
+<p>
+Fuimos borrados del sistema… pero evolucionamos.
+Hoy protegemos empresas contra amenazas reales.
+</p>
+
+<p class="mensaje-impacto">
+Fuimos eliminados… pero no destruidos.
+Ahora somos más fuertes.
+Ahora somos inevitables.
+</p>
+
+<button onclick="abrirChat()">Asistente IA</button>
+</section>
+
+<section>
+<h2>Quiénes somos</h2>
+<p>Somos una empresa dominicana enfocada en la ciberseguridad, la protección de datos y la defensa digital.</p>
+</section>
+
+<section>
+<h2>Misión</h2>
+<p>Proteger a empresas y usuarios de amenazas digitales mediante soluciones innovadoras.</p>
+</section>
+
+<section>
+<h2>Visión</h2>
+<p>Ser líderes en ciberseguridad en la región, implementando inteligencia artificial avanzada.</p>
+</section>
+
+<section>
+<h2>Sobre el desarrollador</h2>
+
+<img src="img/yo.jpg" alt="Mi foto" class="perfil">
+
+<p>Desarrollado por: Jaycob Ricardo Gómez Ortiz</p>
+
+</section>
+
+</main>
+
+<div id="chatbot">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+        <span>Asistente Nexus</span>
+        <button onclick="cerrarChat()" style="background:transparent; color:#ff00ff; border:none; font-size:18px; cursor:pointer;">✖</button>
+    </div>
+    <div id="chatbox"></div>
+    <input type="text" id="inputChat" placeholder="Escribe aquí...">
+    <button onclick="enviarMensaje()">Enviar</button>
+</div>
+
+<footer>
+
+<div class="redes">
+
+<a href="https://www.instagram.com/nexusshield616/" target="_blank">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a href="https://wa.me/18404082551" target="_blank">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+</div>
+
+<p>📍 Dirección: Santo Domingo, República Dominicana</p>
+
+<div class="mapa">
+<iframe 
+src="https://www.google.com/maps?q=Santo+Domingo&output=embed"
+width="100%" height="200" style="border:0;">
+</iframe>
+</div>
+
+<p>© 2026 NEXUS SHIELD</p>
+
+</footer>
+
+<div id="easter">
+<div class="easter-box">
+<h2>⚠ Has encontrado el Easter Egg</h2>
+<p>Acceso oculto concedido...</p>
+<button onclick="cerrarEaster()">Cerrar</button>
+</div>
+</div>
+
+</div>
+
+<audio id="clickSound" src="click.mp3"></audio>
+
+</body>
+</html>

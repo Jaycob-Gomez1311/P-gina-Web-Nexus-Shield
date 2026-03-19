@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto</title>
+
+<link rel="stylesheet" href="estilos.css">
+<script src="script.js"></script>
+
+</head>
+
+<body>
+
+<header>
+<h1>Contacto</h1>
+
+<nav>
+<a href="index.html" onclick="sonido()">Inicio</a>
+<a href="historia.html" onclick="sonido()">Incidente</a>
+<a href="servicios.html" onclick="sonido()">Servicios</a>
+</nav>
+<button onclick="modoOscuro()">Modo</button> 
+</header>
+
+<main>
+
+<section>
+<section>
+    <h2>📁 Logs recuperados</h2>
+    <pre style="background:#111; padding:15px; color:#0f0; overflow-x:auto;">
+[2026-03-15 03:14:15] Intrusión detectada desde IP 192.168.0.45
+[2026-03-15 03:14:16] Eliminación masiva de archivos...
+[2026-03-15 03:14:18] Base de datos cliente eliminada
+[2026-03-15 03:14:20] Redes sociales desvinculadas
+[2026-03-15 03:14:25] Sistema comprometido - Respuesta automática activada
+    </pre>
+</section>
+</section>
+
+<section>
+
+<h2>Contáctanos</h2>
+
+<!-- ✅ FORM CORREGIDO -->
+<form onsubmit="validarFormulario(event)">
+
+<input type="text" placeholder="Nombre" required>
+
+<input type="email" id="correo" placeholder="Correo" required>
+
+<div id="errorCorreo" class="error">
+⚠ Debes ingresar un correo válido con @
+</div>
+
+<textarea placeholder="Mensaje" required></textarea>
+
+<button type="submit">Enviar</button>
+
+</form>
+
+</section>
+
+</main>
+
+<audio id="clickSound" src="click.mp3"></audio>
+
+</body>
+</html>
